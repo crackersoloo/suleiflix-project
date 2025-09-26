@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suleiflix - Series</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      padding: 20px;
+      background-color: #111;
+    }
+
+    header h1 {
+      color: limegreen;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: red;
+    }
+
+    .search-bar {
+      margin: 20px;
+    }
+    .search-bar input {
+      padding: 10px;
+      width: 300px;
+      border-radius: 5px;
+      border: none;
+    }
+    .search-bar button {
+      padding: 10px 15px;
+      margin-left: 10px;
+      border: none;
+      border-radius: 5px;
+      background: red;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .search-bar button:hover {
+      background: darkred;
+    }
+
+    .series-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 30px;
+      flex-wrap: wrap;
+    }
+
+    .series-card {
+      background: #222;
+      border-radius: 15px;
+      padding: 20px;
+      width: 280px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.7);
+      transition: transform 0.3s;
+    }
+
+    .series-card:hover {
+      transform: scale(1.05);
+    }
+
+    .series-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .series-card h2 {
+      margin: 15px 0 10px;
+      color: #fff;
+    }
+
+    .series-card p {
+      font-size: 14px;
+      color: #ccc;
+      margin-bottom: 15px;
+    }
+
+    .series-card a {
+      display: inline-block;
+      padding: 10px 15px;
+      background: red;
+      color: white;
+      font-weight: bold;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .series-card a:hover {
+      background: darkred;
+    }
+
+    .not-found {
+      display: none;
+      margin-top: 20px;
+      font-size: 18px;
+      color: red;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 15px;
+      font-size: 12px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Suleiflix</h1>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="movies.html">MOVIES</a>
+      <a href="series.html">SERIES</a>
+      <a href="about.html">ABOUT</a>
+    </nav>
+  </header>
+
+  <!-- Search Bar -->
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search for a series...">
+    <button onclick="searchSeries()">Search</button>
+  </div>
+
+  <div class="series-container" id="seriesContainer">
+    <!-- Black Rabbit -->
+    <div class="series-card">
+      <img src="images/black-rabbit-poster.jpg" alt="Black Rabbit Poster">
+      <h2>Black Rabbit</h2>
+      <p>A nightclub owner’s life unravels when his estranged brother returns, dragging him into danger and betrayal.</p>
+      <a href="https://youtu.be/3qVZKf8sdKE?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- The Terminal List -->
+    <div class="series-card">
+      <img src="images/the-terminal-list-poster.jpg" alt="The Terminal List Poster">
+      <h2>The Terminal List</h2>
+      <p>A Navy SEAL uncovers a deadly conspiracy after his platoon is ambushed. A revenge-driven action thriller.</p>
+      <a href="https://youtu.be/jLFDgXC7iWc?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- House of Guinness -->
+    <div class="series-card">
+      <img src="images/house-of-guinness-poster.jpg" alt="House of Guinness Poster">
+      <h2>House of Guinness</h2>
+      <p>Drama unfolds in 19th-century Dublin as the Guinness heirs battle over power, politics, and family secrets.</p>
+      <a href="https://youtu.be/ikMQ4-Guxns?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Countdown -->
+    <div class="series-card">
+      <img src="images/countdown-poster.jpg" alt="Countdown Poster">
+      <h2>Countdown</h2>
+      <p>A high-stakes thriller where time is the enemy. Can catastrophe be stopped before the clock runs out?</p>
+      <a href="https://youtube.com/playlist?list=PLg-Fy6Rww3ZVn0i8JPYbMiHbSHPzYDYXw&feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Wayward -->
+    <div class="series-card">
+      <img src="images/wayward-poster.jpg" alt="Wayward Poster">
+      <h2>Wayward</h2>
+      <p>Two teens uncover sinister secrets in their town after escaping from a shady reform school.</p>
+      <a href="https://youtu.be/ARTed4NO554?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- The Girlfriend -->
+    <div class="series-card">
+      <img src="images/the-girlfriend-poster.jpg" alt="The Girlfriend Poster">
+      <h2>The Girlfriend</h2>
+      <p>A mother suspects her son’s new girlfriend hides dark intentions in this psychological thriller.</p>
+      <a href="https://youtu.be/mpqNHhLPYx0?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Butterfly -->
+    <div class="series-card">
+      <img src="images/butterfly-poster.jpg" alt="Butterfly Poster">
+      <h2>Butterfly</h2>
+      <p>A moving tale of transformation, hidden truths, and the fragile journey toward self-discovery.</p>
+      <a href="https://youtu.be/KglYoh_R8c4?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Untamed -->
+    <div class="series-card">
+      <img src="images/untamed-poster.jpg" alt="Untamed Poster">
+      <h2>Untamed</h2>
+      <p>In America’s wild parks, a lawman investigates brutal crimes where survival meets human darkness.</p>
+      <a href="https://youtube.com/playlist?list=PLs3DOuT3JlGTXcfADIIRwbIEN3zMb39Ud&feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Runarounds -->
+    <div class="series-card">
+      <img src="images/runarounds-poster.jpg" alt="Runarounds Poster">
+      <h2>Runarounds</h2>
+      <p>A quirky series exploring cycles and repetition in life, with interconnected characters and stories.</p>
+      <a href="https://youtu.be/Q0CV72x1l9E?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- American Primeval -->
+    <div class="series-card">
+      <img src="images/american-primeval-poster.jpg" alt="American Primeval Poster">
+      <h2>American Primeval</h2>
+      <p>A brutal Western set in the 1800s exploring survival, violence, and cultural clashes.</p>
+      <a href="https://youtu.be/41So2GmpCMI?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Goalboy -->
+    <div class="series-card">
+      <img src="images/goalboy-poster.jpg" alt="Goalboy Poster">
+      <h2>Goalboy</h2>
+      <p>A young footballer chases his dreams, balancing ambition, teamwork, and personal struggles.</p>
+      <a href="https://youtu.be/0fGiSY7MTfY?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Trigger -->
+    <div class="series-card">
+      <img src="images/trigger-poster.jpg" alt="Trigger Poster">
+      <h2>Trigger</h2>
+      <p>A relentless cop chases an underground arms dealer in a country where guns are outlawed.</p>
+      <a href="https://youtu.be/2vvbbpTFqKA?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <div class="not-found" id="notFoundMessage">
+    Series not available
+  </div>
+
+  <footer>
+    DESIGNED BY SULEIMAN
+  </footer>
+
+  <script>
+    function searchSeries() {
+      const input = document.getElementById("searchInput").value.toLowerCase();
+      const seriesCards = document.querySelectorAll(".series-card");
+      let found = false;
+
+      seriesCards.forEach(card => {
+        const title = card.querySelector("h2").textContent.toLowerCase();
+        const desc = card.querySelector("p").textContent.toLowerCase();
+        if (title.includes(input) || desc.includes(input)) {
+          card.style.display = "block";
+          found = true;
+        } else {
+          card.style.display = "none";
+        }
+      });
+
+      document.getElementById("notFoundMessage").style.display = found ? "none" : "block";
+    }
+  </script>
+</body>
+</html>

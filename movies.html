@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Suleiflix - Movies</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      padding: 20px;
+      background-color: #111;
+    }
+
+    header h1 {
+      color: limegreen;
+      margin: 0;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: red;
+    }
+
+    #searchBar {
+      margin-top: 15px;
+      padding: 8px;
+      width: 60%;
+      max-width: 600px;
+      border-radius: 5px;
+      border: none;
+      font-size: 16px;
+    }
+
+    #noResults {
+      display: none;
+      margin-top: 20px;
+      color: #ff6b6b;
+      font-size: 18px;
+    }
+
+    .movie-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 30px;
+      flex-wrap: wrap;
+      padding-bottom: 40px;
+    }
+
+    .movie-card {
+      background: #222;
+      border-radius: 15px;
+      padding: 20px;
+      width: 280px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.7);
+      transition: transform 0.3s;
+      text-align: left;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+
+    .movie-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .movie-card h2 {
+      margin: 12px 0 8px;
+      color: #fff;
+      font-size: 1.1rem;
+    }
+
+    .movie-card p {
+      font-size: 14px;
+      color: #ccc;
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+
+    .movie-card ul {
+      margin: 0 0 10px 18px;
+      color: #ddd;
+      font-size: 13px;
+    }
+
+    .movie-card a.watch-btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #ff2d2d;
+      color: white;
+      font-weight: bold;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .movie-card a.watch-btn:hover {
+      background: #c21b1b;
+    }
+
+    .watermark {
+      position: fixed;
+      bottom: 10px;
+      left: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: rgba(0,150,255,0.85);
+      transform: rotate(-20deg);
+      pointer-events: none;
+      text-shadow: 0 0 6px rgba(0,150,255,0.5);
+    }
+
+    footer {
+      margin-top: 10px;
+      padding: 15px;
+      font-size: 12px;
+      color: gray;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Suleiflix</h1>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="movies.html">MOVIES</a>
+      <a href="series.html">SERIES</a>
+      <a href="about.html">ABOUT</a>
+    </nav>
+    <input type="text" id="searchBar" placeholder="Search for a movie or keyword..."/>
+  </header>
+
+  <div id="noResults">Movie not available</div>
+
+  <div class="movie-container" id="movieContainer">
+    <!-- God of War -->
+    <div class="movie-card">
+      <img src="images/god-of-war-poster.jpg" alt="God of War Poster">
+      <h2>God of War</h2>
+      <p>Fan-made cinematic movie of Kratos' Ragnarok in Valhalla. Action, Norse mythology, and epic battles await.</p>
+      <ul>
+        <li><strong>Genre:</strong> Action, Fantasy</li>
+        <li><strong>Year:</strong> 2024</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/CumW3IY1mMg?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- The Medallion -->
+    <div class="movie-card">
+      <img src="images/the-medallion-poster.jpg" alt="The Medallion Poster">
+      <h2>The Medallion (2003)</h2>
+      <p>Jackie Chan stars as Inspector Eddie Yang, who gains supernatural powers from a magical medallion while trying to protect a chosen child.</p>
+      <ul>
+        <li><strong>Stars:</strong> Jackie Chan, Claire Forlani, Lee Evans</li>
+        <li><strong>Genre:</strong> Action, Comedy, Martial Arts</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/UQgjo4RLd7I?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- The Mobster -->
+    <div class="movie-card">
+      <img src="images/the-mobster-poster.jpg" alt="The Mobster Poster">
+      <h2>The Mobster</h2>
+      <p>Paul seeks revenge after his daughter’s tragic death, leading to a violent confrontation with the Russian mafia.</p>
+      <ul>
+        <li><strong>Stars:</strong> Nicolas Cage, Rachel Nichols</li>
+        <li><strong>Genre:</strong> Thriller, Crime</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/Ajm8kxdqcVo?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- The Quake -->
+    <div class="movie-card">
+      <img src="images/the-quake-poster.jpg" alt="The Quake Poster">
+      <h2>The Quake (2018)</h2>
+      <p>Norwegian disaster film where geologist Kristian races to warn Oslo about a devastating earthquake and save his family.</p>
+      <ul>
+        <li><strong>Original title:</strong> Skjelvet</li>
+        <li><strong>Genre:</strong> Disaster, Thriller</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/a9YUJ0_h3Es?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Assassinator -->
+    <div class="movie-card">
+      <img src="images/assassinator-poster.jpg" alt="Assassinator Poster">
+      <h2>The Assassinator 2</h2>
+      <p>Action blockbuster (Jason Statham) with high-octane fights and revenge-driven thrills.</p>
+      <ul>
+        <li><strong>Type:</strong> Action, Thriller</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/YNemVi1H8Ck?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Into the Badlands -->
+    <div class="movie-card">
+      <img src="images/into-the-badlands-poster.jpg" alt="Into the Badlands Poster">
+      <h2>Into the Badlands</h2>
+      <p>Post-apocalyptic martial-arts series following Sunny and M.K. Full playlist available on YouTube.</p>
+      <ul>
+        <li><strong>Stars:</strong> Daniel Wu, Aramis Knight</li>
+        <li><strong>Genre:</strong> Action, Drama</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/1ZgC5bm5V4M?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Black Adam 2 -->
+    <div class="movie-card">
+      <img src="images/black-adam-2-poster.jpg" alt="Black Adam 2 Poster">
+      <h2>Black Adam 2 (2025)</h2>
+      <p>Dwayne Johnson returns as Black Adam — potential clashes and new chapters in the DC cinematic universe.</p>
+      <ul>
+        <li><strong>Genre:</strong> Superhero, Action</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/EtWUfvUnF_I?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+
+    <!-- Hollywood Action Movies -->
+    <div class="movie-card">
+      <img src="images/hollywood-action-movies-poster.jpg" alt="Hollywood Action Movies Poster">
+      <h2>Hollywood Action Movies</h2>
+      <p>A full Hollywood English action movie collection. High thrills, stunts, and nonstop action.</p>
+      <ul>
+        <li><strong>Genre:</strong> Action, English Movies</li>
+      </ul>
+      <a class="watch-btn" href="https://youtu.be/OozcJn3zLFg?feature=shared" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <div class="watermark">DESIGNED BY SULEIMAN</div>
+
+  <footer>
+    &copy; Suleiflix
+  </footer>
+
+  <script>
+    const searchBar = document.getElementById('searchBar');
+    const movieContainer = document.getElementById('movieContainer');
+    const noResults = document.getElementById('noResults');
+    const movieCards = Array.from(movieContainer.getElementsByClassName('movie-card'));
+
+    function normalize(str) {
+      return (str || '').toString().toLowerCase().trim();
+    }
+
+    function filterMovies() {
+      const q = normalize(searchBar.value);
+      let visible = 0;
+      movieCards.forEach(card => {
+        const title = normalize(card.querySelector('h2')?.innerText);
+        const desc = normalize(card.querySelector('p')?.innerText);
+        if (!q || title.includes(q) || desc.includes(q)) {
+          card.style.display = '';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      noResults.style.display = (visible === 0 ? 'block' : 'none');
+    }
+
+    searchBar.addEventListener('input', filterMovies);
+    filterMovies();
+  </script>
+</body>
+</html>
